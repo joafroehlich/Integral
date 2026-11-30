@@ -989,7 +989,7 @@ der x-Achse bis π/2 und der y-Achse begrenzt wird, halbiert werden soll?</p>
 
 <img src="Aufgabe200.jpg" ></p>
 
-a = <input type="text" id="Eintrag200" maxlength="0,523" ></input> LE <button id="Pruef200" onclick="Aufgabe200()">Prüfen</button></p>
+a = <input type="text" id="Eintrag200" maxlength="5" ></input> LE <button id="Pruef200" onclick="Aufgabe200()">Prüfen</button></p>
 
                       <script>
                         function Aufgabe200() { 
@@ -1004,23 +1004,484 @@ a = <input type="text" id="Eintrag200" maxlength="0,523" ></input> LE <button id
                          
                       </script>
 
- <!--//Aufgabe 199-->
+ <!--//Aufgabe 201-->
 
-  <h2>Aufgabe 199</h2><p>
+  <h2>Aufgabe 201</h2><p>
 
- <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></msup></math>, die x-Achse und die Gerade x = 1 begrenzen
+ Berechnen Sie den Flächeninhalt A, der von <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mfenced><mrow><mi mathvariant="normal">x</mi><mo>&#x2212;</mo><mn>2</mn></mrow></mfenced><mn>4</mn></msup></math>,
 
-die Fläche A.
+der x-Achse und der Tangente von P(0|16) aus an f<sub>(x)</sub> begrenzt wird.     </p>
 
-In welchem Abstand a muss eine Parallele zur y-Achse verlaufen,
+<img src="Aufgabe201.jpg" ></p>
 
-wenn A im Verhältnis 1:2 geteilt werden soll? </p>  
+<button  onclick="window.open('Integral_Aufgabe201.html');" >Lösung</button></p>
 
-<img src="Aufgabe199.jpg" ></p>
+<!--//Aufgabe 202-->
 
-<button  onclick="window.open('Integral_Aufgabe199.html');" >Lösung</button></p>
+  <h2>Aufgabe 202</h2><p>
 
-  <a href= "index.html" ><p class="Text2" > <span style= "background-color:white;">zurück</span></p></a></div></main>
+Berechnen Sie den Flächeninhalt A, der von <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mfrac><mn>1</mn><mrow><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></mrow></mfrac><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>25</mn></math>,
+
+der x-Achse und der Tangente von P(0,5|3,75) aus an f<sub>(x)</sub> begrenzt wird.</p>     
+
+<img src="Aufgabe202.jpg" ></p>
+
+A = <input type="text" id="Eintrag202" maxlength="4" ></input> FE <button id="Pruef202" onclick="Aufgabe202()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe202() { 
+                                                
+                          if (Eintrag202.value=="0,69") {alert("Richtig"); document.getElementById("Pruef202").disabled= true;
+                          }  
+                           
+                          else if (Eintrag202.value!="0,69" && Eintrag202.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag202").value="0,69"; window.open('Integral_Aufgabe202.html');           
+                          document.getElementById("Pruef202").disabled= true;}
+                               
+                          else if (Eintrag202.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 203-->
+
+  <h2>Aufgabe 203</h2><p>
+
+Berechnen Sie den Flächeninhalt A, der von <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>25</mn><msup><mi mathvariant="normal">x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn></math>,
+
+der x-Achse und der Normalen durch P(-2|4) auf f<sub>(x)</sub> begrenzt wird.    </p>
+
+<img src="Aufgabe203.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe203.html');" >Lösung</button></p>
+
+<!--//Aufgabe 204-->
+
+  <h2>Aufgabe 204</h2><p>
+
+Berechnen Sie den Flächeninhalt A, der von
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>5</mn><msup><mi mathvariant="normal">x</mi><mn>3</mn></msup><mo>&#x2212;</mo><mn>1</mn><mo>,</mo><mn>5</mn><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>5</mn><mi mathvariant="normal">x</mi><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>5</mn></math>
+
+und der Normalen im Wendepunkt von f(x) begrenzt wird. </p>    
+
+<img src="Aufgabe204.jpg" ></p>
+
+A = <input type="text" id="Eintrag204" maxlength="1" ></input> FE <button id="Pruef204" onclick="Aufgabe204()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe204() { 
+                                                
+                          if (Eintrag204.value=="4") {alert("Richtig"); document.getElementById("Pruef204").disabled= true;
+                          }  
+                           
+                          else if (Eintrag204.value!="4" && Eintrag204.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag204").value="4"; window.open('Integral_Aufgabe204.html');           
+                          document.getElementById("Pruef204").disabled= true;}
+                               
+                          else if (Eintrag204.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 205-->
+
+  <h2>Aufgabe 205</h2><p>
+
+In welchem Abstand a muss eine Parallele g zur x-Achse
+
+verlaufen, damit sie den Graphen von <math mathsize="1em"></math><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mn>4</mn><mi mathvariant="normal">x</mi><mo>&#x2212;</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></math>
+
+zwischen x = 0 und x = 2 so teilt, dass die Flächen zwischen dem Graphen und g gleich groß sind?      </p>
+
+<img src="Aufgabe205.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe205.html');" >Lösung</button></p>
+
+<!--//Aufgabe 206-->
+
+  <h2>Aufgabe 206</h2><p>
+
+ In welchem Abstand a muss eine Parallele g zur x-Achse
+
+verlaufen, damit sie den Graphen von <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mn>6</mn><msup><mfenced><mrow><mi mathvariant="normal">x</mi><mo>+</mo><mn>2</mn></mrow></mfenced><mn>2</mn></msup></math> 
+
+zwischen x = -1 und x = 4 so teilt, dass die Flächen zwischen dem Graphen und g gleich groß sind? </p>
+
+<img src="Aufgabe206.jpg" ></p>
+
+a = <input type="text" id="Eintrag206" maxlength="1" ></input> LE <button id="Pruef206" onclick="Aufgabe206()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe206() { 
+                                                
+                          if (Eintrag206.value=="1") {alert("Richtig"); document.getElementById("Pruef206").disabled= true;
+                          }  
+                           
+                          else if (Eintrag206.value!="1" && Eintrag206.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag206").value="1"; window.open('Integral_Aufgabe206.html');           
+                          document.getElementById("Pruef206").disabled= true;}
+                               
+                          else if (Eintrag206.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 207-->
+
+  <h2>Aufgabe 207</h2><p>
+
+Berechnen Sie den Flächeninhalt A<sub>(t)</sub>, der von
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">tx</mi><mn>3</mn></msup><mo>&#x2212;</mo><mn>3</mn><mfenced><mrow><mi mathvariant="normal">t</mi><mo>+</mo><mn>1</mn></mrow></mfenced><mi mathvariant="normal">x</mi></math> 
+
+und der Geraden <math mathsize="1em"><msub><mi mathvariant="normal">g</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>&#x2212;</mo><mn>3</mn><mi mathvariant="normal">x</mi></math>  
+
+begrenzt wird. </p>
+
+<img src="Aufgabe207.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe207.html');" >Lösung</button></p>
+
+<!--//Aufgabe 208-->
+
+  <h2>Aufgabe 208</h2><p>
+
+Berechnen Sie den Flächeninhalt A<sub>(t)</sub>, der für t > 0 von
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mfrac><mrow><msup><mi mathvariant="normal">tx</mi><mn>2</mn></msup><mo>&#x2212;</mo><mn>4</mn></mrow><mrow><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></mrow></mfrac></math>
+
+der x- und y-Achse und den Geraden y = t und <math mathsize="1em"><mi mathvariant="normal">x</mi><mo>=</mo><mfrac><mn>4</mn><msqrt><mi mathvariant="normal">t</mi></msqrt></mfrac></math>
+
+begrenzt wird. </p>
+
+<img src="Aufgabe208.jpg" ></p>
+
+A = <input type="text" id="Eintrag208" maxlength="3" ></input> FE <button id="Pruef208" onclick="Aufgabe208()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe208() { 
+                                                
+                          if (Eintrag208.value=="3ⱱt") {alert("Richtig"); document.getElementById("Pruef208").disabled= true;
+                          }  
+                           
+                          else if (Eintrag208.value!="3ⱱt" && Eintrag208.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag208").value="3ⱱt"; window.open('Integral_Aufgabe208.html');           
+                          document.getElementById("Pruef208").disabled= true;}
+                               
+                          else if (Eintrag208.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 209-->
+
+  <h2>Aufgabe 209</h2><p>
+
+Berechnen Sie den minimalen Flächeninhalt A<sub>(a)</sub>, der von
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mi mathvariant="normal">a</mi><mo>&#xd7;</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></math> und <math mathsize="1em"><msub><mi mathvariant="normal">g</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>&#x2212;</mo><mfrac><mn>1</mn><mi mathvariant="normal">a</mi></mfrac><mo>&#xd7;</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></math> 
+
+für x aus (0|π) begrenzt wird. </p>
+
+<img src="Aufgabe209.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe209.html');" >Lösung</button></p>
+
+<!--//Aufgabe 210-->
+
+  <h2>Aufgabe 210</h2><p>
+
+Berechnen Sie das Verhältnis der Flächeninhalte A<sub>1</sub> zwischen
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mn>0</mn><mo>,</mo><mn>5</mn><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mfenced><mrow><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>&#x2212;</mo><mn>4</mn></mrow></mfenced></math> 
+
+und der x-Achse und A<sub>2</sub> zwischen f(x) und der Geraden y = -2
+
+<img src="Aufgabe210.jpg" ></p>
+
+V = <input type="text" id="Eintrag210" maxlength="4" ></input> : 1 <button id="Pruef210" onclick="Aufgabe210()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe210() { 
+                                                
+                          if (Eintrag210.value=="1,41") {alert("Richtig"); document.getElementById("Pruef210").disabled= true;
+                          }  
+                           
+                          else if (Eintrag210.value!="1,41" && Eintrag210.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag210").value="1,41"; window.open('Integral_Aufgabe210.html');           
+                          document.getElementById("Pruef210").disabled= true;}
+                               
+                          else if (Eintrag210.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 211-->
+
+  <h2>Aufgabe 211</h2><p>
+
+Berechnen Sie den Flächeninhalt A, der von
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>&#x2212;</mo><mfrac><mn>1</mn><mn>12</mn></mfrac><msup><mi mathvariant="normal">x</mi><mn>3</mn></msup><mo>+</mo><mn>1</mn><mo>,</mo><mn>5</mn><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn></math>
+
+und der Tangente in (0|9) an f<sub>(x)</sub> für x ≥ 0 begrenzt wird.  Wie groß ist der maximale Abstand a
+
+eines Punktes auf f(x) vom Punkt (0|0)? </p>
+
+<img src="Aufgabe211.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe211.html');" >Lösung</button></p>
+
+<!--//Aufgabe 212-->
+
+  <h2>Aufgabe 212</h2><p>
+
+Wie groß ist c, wenn <math mathsize="1em"><msub><mi mathvariant="normal">g</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mi mathvariant="normal">c</mi></math>
+
+mit <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></math> eine Fläche A
+
+von 36 einschließt? 
+
+<img src="Aufgabe212.jpg" ></p>
+
+c = <input type="text" id="Eintrag212" maxlength="1" ></input> <button id="Pruef212" onclick="Aufgabe212()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe212() { 
+                                                
+                          if (Eintrag212.value=="9") {alert("Richtig"); document.getElementById("Pruef212").disabled= true;
+                          }  
+                           
+                          else if (Eintrag212.value!="9" && Eintrag212.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag212").value="9"; window.open('Integral_Aufgabe212.html');           
+                          document.getElementById("Pruef212").disabled= true;}
+                               
+                          else if (Eintrag212.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 213-->
+
+  <h2>Aufgabe 213</h2><p>
+
+Wie groß ist c, wenn <math mathsize="1em"><msub><mi mathvariant="normal">g</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>&#x2212;</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>+</mo><mi mathvariant="normal">c</mi></math> mit <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></math> eine
+
+Fläche A von 8/3 einschließt? </p>
+
+<img src="Aufgabe213.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe213.html');" >Lösung</button></p>
+
+<!--//Aufgabe 214-->
+
+  <h2>Aufgabe 214</h2><p>
+
+Wie groß ist m, wenn <math mathsize="1em"><msub><mi mathvariant="normal">g</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mi mathvariant="normal">mx</mi></math> mit <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></math> 
+
+eine Fläche A von 4/3 einschließt?</p>       
+
+<img src="Aufgabe214.jpg" ></p>
+
+m = <input type="text" id="Eintrag214" maxlength="1" ></input> <button id="Pruef214" onclick="Aufgabe214()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe214() { 
+                                                
+                          if (Eintrag214.value=="2") {alert("Richtig"); document.getElementById("Pruef214").disabled= true;
+                          }  
+                           
+                          else if (Eintrag214.value!="2" && Eintrag214.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag214").value="2"; window.open('Integral_Aufgabe214.html');           
+                          document.getElementById("Pruef214").disabled= true;}
+                               
+                          else if (Eintrag214.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 215-->
+
+  <h2>Aufgabe 215</h2><p>
+
+Berechnen Sie den Flächeninhalt A, der von <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>&#x2212;</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>+</mo><mn>4</mn></math>
+
+und den beiden Sehnen von den Nullstellen von f<sub>(x)</sub> 
+
+zum Hochpunkt begrenzt wird.</p>      
+
+<img src="Aufgabe215.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe215.html');" >Lösung</button></p>
+
+<!--//Aufgabe 216-->
+
+  <h2>Aufgabe 216</h2><p>
+
+Berechnen Sie den Flächeninhalt A<sub>(m)</sub>, der von <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>&#x2212;</mo><mn>4</mn><mi mathvariant="normal">x</mi></math>
+
+und von <math mathsize="1em"><msub><mi mathvariant="normal">g</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mi mathvariant="normal">mx</mi></math>
+
+begrenzt wird. </p>
+
+<img src="Aufgabe216.jpg" ></p>
+
+<math mathsize="1em"><msub><mi mathvariant="normal">A</mi><mfenced><mi mathvariant="normal">m</mi></mfenced></msub><mo>=</mo><mfrac><mrow><msup><mfenced><mrow><mi mathvariant="normal">m</mi><mo>+</mo><mo>?</mo></mrow></mfenced><mn>2</mn></msup></mrow><mn>2</mn></mfrac></math></p>
+
+? = <input type="text" id="Eintrag216" maxlength="1" ></input> FE <button id="Pruef216" onclick="Aufgabe216()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe216() { 
+                                                
+                          if (Eintrag216.value=="4") {alert("Richtig"); document.getElementById("Pruef216").disabled= true;
+                          }  
+                           
+                          else if (Eintrag216.value!="4" && Eintrag216.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag216").value="4"; window.open('Integral_Aufgabe216.html');           
+                          document.getElementById("Pruef216").disabled= true;}
+                               
+                          else if (Eintrag216.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 217-->
+
+  <h2>Aufgabe 217</h2><p>
+
+Berechnen Sie das Verhältnis des Flächeninhalts A<sub>1</sub> zwischen
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">ax</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn></math>
+
+und der x-Achse und dem des Dreiecks A<sub>2</sub> zwischen
+
+den Nullstellen und dem Hochpunkt von f<sub>(x)</sub>.</p>
+
+<img src="Aufgabe217.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe217.html');" >Lösung</button></p>
+
+<!--//Aufgabe 218-->
+
+  <h2>Aufgabe 218</h2><p>
+
+Wie lautet die Gleichung f<sub>(x)</sub> einer Parabel 2. Grades, die die
+
+x-Achse in den Punkten (0|0) und (4|0) schneidet, deren Flächeninhalt
+
+zwischen f<sub>(x)</sub> und der x-Achse <math mathsize="1em"><mn>21</mn><mfrac><mn>1</mn><mn>3</mn></mfrac></math> beträgt und deren Steigung im
+
+Punkt (4|0) positiv ist?</p>       
+
+<img src="Aufgabe218.jpg" ></p>
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>?</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>&#x2212;</mo><mn>8</mn><mi mathvariant="normal">x</mi></math></p>
+
+? = <input type="text" id="Eintrag218" maxlength="1" ></input> <button id="Pruef218" onclick="Aufgabe218()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe218() { 
+                                                
+                          if (Eintrag218.value=="2") {alert("Richtig"); document.getElementById("Pruef218").disabled= true;
+                          }  
+                           
+                          else if (Eintrag218.value!="2" && Eintrag218.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag218").value="2"; window.open('Integral_Aufgabe218.html');           
+                          document.getElementById("Pruef218").disabled= true;}
+                               
+                          else if (Eintrag218.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 219-->
+
+  <h2>Aufgabe 219</h2><p>
+
+Wie lautet die Gleichung f<sub>(x)</sub> einer Parabel 2. Grades, die die x-Achse
+
+in den Punkten (-4|0) und (3|0) schneidet und deren Flächeninhalt zwischen f<sub>(x)</sub>
+
+und der x-Achse <math mathsize="1em"><mn>42</mn><mfrac><mn>7</mn><mn>8</mn></mfrac></math> beträgt?</p>       
+
+<img src="Aufgabe219.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe219.html');" >Lösung</button></p>
+
+<!--//Aufgabe 220-->
+
+  <h2>Aufgabe 220</h2><p>
+
+Wie lautet die Gleichung f<sub>(x)</sub> einer Parabel 2. Grades, die die x-Achse
+
+in den Punkten (4-|0) und (3|0) schneidet und deren Flächeninhalt links von
+
+der y-Achse zwischen f<sub>(x)</sub> und der x-Achse um 12 1/6 größer ist als
+
+rechts davon?    </p>       
+
+<img src="Aufgabe220.jpg" ></p>
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>?</mo><mfenced><mrow><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>+</mo><mi mathvariant="normal">x</mi><mo>&#x2212;</mo><mn>12</mn></mrow></mfenced></math></p>
+
+? = <input type="text" id="Eintrag220" maxlength="1" ></input> <button id="Pruef220" onclick="Aufgabe220()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe220() { 
+                                                
+                          if (Eintrag220.value=="±") {alert("Richtig"); document.getElementById("Pruef220").disabled= true;
+                          }  
+                           
+                          else if (Eintrag220.value!="±" && Eintrag220.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag220").value="±"; window.open('Integral_Aufgabe220.html');           
+                          document.getElementById("Pruef220").disabled= true;}
+                               
+                          else if (Eintrag220.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 221-->
+
+  <h2>Aufgabe 221</h2><p>
+
+Berechnen Sie den Flächeninhalt A, der von <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">x</mi><mn>3</mn></msup><mo>+</mo><mn>4</mn><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>&#x2212;</mo><mn>3</mn><mi mathvariant="normal">x</mi><mo>&#x2212;</mo><mn>18</mn></math>,
+
+ihrem Berührpunkt bei (-3|0), einer weiteren Nullstelle und der
+
+x-Achse begrenzt wird.</p>       
+
+<img src="Aufgabe221.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe221.html');" >Lösung</button></p>
+
+<!--//Aufgabe 222-->
+
+  <h2>Aufgabe 222</h2><p>
+
+Wie lautet die Gleichung f<sub>(x)</sub> einer ganzrationalen Funktion 3. Grades,
+
+die in (0|0) einen Wendepunkt, im Punkt (√3/3|y) die Steigung 0 hat und
+
+für x ≥ 0 mit der x-Achse einen Flächeninhalt von 0,75 einschließt?    </p>       
+
+<img src="Aufgabe222.jpg" ></p>
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mo>?</mo><mfenced><mrow><mn>3</mn><msup><mi mathvariant="normal">x</mi><mn>3</mn></msup><mo>+</mo><mn>3</mn><mi mathvariant="normal">x</mi></mrow></mfenced></math></p>
+
+? = <input type="text" id="Eintrag222" maxlength="1" ></input> <button id="Pruef222" onclick="Aufgabe222()">Prüfen</button></p>
+
+                      <script>
+                        function Aufgabe222() { 
+                                                
+                          if (Eintrag222.value=="±") {alert("Richtig"); document.getElementById("Pruef222").disabled= true;
+                          }  
+                           
+                          else if (Eintrag222.value!="±" && Eintrag222.value!=="") {alert("Leider falsch. Die Lösung wird angezeigt."); document.getElementById("Eintrag222").value="±"; window.open('Integral_Aufgabe222.html');           
+                          document.getElementById("Pruef222").disabled= true;}
+                               
+                          else if (Eintrag222.value=="") {alert("Bitte eine Eingabe machen")}}
+                         
+                      </script>
+
+ <!--//Aufgabe 223-->
+
+  <h2>Aufgabe 223</h2><p>
+
+Wie lautet die Gleichung f<sub>(x)</sub> einer ganzrationalen Funktion 3. Grades,
+
+die durch (0|0) geht, in (2|f<sub>(2)</sub>) einen Wendepunkt, im Punkt (1|f<sub>(1)</sub>) die
+
+Steigung 0 hat und mit der x-Achse einen Flächeninhalt von 9
+
+einschließt? </p>       
+
+<img src="Aufgabe223.jpg" ></p>
+
+<button  onclick="window.open('Integral_Aufgabe223.html');" >Lösung</button></p>
+
+<a href= "index.html" ><p class="Text2" > <span style= "background-color:white;">zurück</span></p></a></div></main>
 
         <script>
             document.body.addEventListener("input", function(inputEvent) {
