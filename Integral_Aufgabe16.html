@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="de">
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flächenberechnung durch Integration</title>
+  
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script> 
+ 
+<link rel="stylesheet" href ="style.css"> 
+
+</head>
+<body style="background-color: white;">
+
+    <style> 
+         
+        .Text1 {font-size: 1.5em;font-family: Verdana,Sans-serif; margin:0.5em;}
+        .Text2 { font-size: 1em; font-family: Verdana,Sans-serif;margin-top:1em;margin-left:0.5em;}
+        .Text3 { font-size: 0.6em; font-family: monospace,monospace;margin:0.5em; }
+        
+        body { margin: 0; font-family: Verdana,Sans-serif; font-size: 1.05rem; line-height: 1.2; background: #fff; }  
+       main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1rem; margin: 1.4rem 0 0.3rem; }
+.check input { font-size: 1.05rem; padding: 0.2rem; width: 4rem; }
+.check button { font-size: 1.05rem; padding: 0.2rem 0.6rem; } 
+.br-mobil {
+            display: none;}
+.br-desk {
+            display: block;}
+.desktop-break {
+            display: block;
+                 content: "";   
+                 height: 0.8em;  }
+.desktop-plus {
+            display: inline-block;}
+.mobile-break {
+            display: none; }            
+.mobile-plus {
+            display: none;}  
+
+@media screen and (max-width: 576px) {
+
+            .br-mobil {
+                display: block;}
+
+            .br-desk {
+                display: none;} 
+
+            .desktop-break {
+                display: none; }    
+                
+            .desktop-plus {
+                display: none; }
+
+            .mobile-break {
+                 display: block;
+                 content: "";   
+                 height: 0.8em;  }                
+                          
+            .mobile-plus {
+                 display: inline-block; }
+                           
+                }
+
+        input {background-color:yellow; }
+
+        img {
+               max-width: 100%;
+               height: auto;
+               display: block;
+            }    
+        
+    </style>
+
+    <main>
+
+
+<div style ="white-space:pre-wrap;"><h2>Aufgabe 16</h2>
+
+Berechnen Sie den Flächeninhalt A, der von f<sub>(x)</sub> = x, 
+der x-Achse und den Geraden x = 7 und x = 10 begrenzt wird. 
+
+<img src="Aufgabe16.jpg"> 
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mo>&#x222b;</mo><mn>7</mn><mn>10</mn></msubsup><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mi>dx</mi><mo>=</mo><msubsup><mo>&#x222b;</mo><mn>7</mn><mn>10</mn></msubsup><mi mathvariant="normal">x</mi><mi>dx</mi></math>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mfenced open="|" close="|"><mfrac><mrow><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac></mfenced><mn>7</mn><mn>10</mn></msubsup><mo>=</mo><mfenced open="|" close="|"><mrow><mn>50</mn><mo>-</mo><mn>24</mn><mo>,</mo><mn>5</mn></mrow></mfenced></math>
+
+<span style="color:red"><b>A = 25,5 FE</b></span>
+
+oder elementar Berechnung Flächeninhalt Trapez:
+
+    f<sub>10</sub> + f<sub>(7)</sub>
+A = -------------- * (10 - 7)
+          2
+
+     10 + 7 
+A = --------- * 3 = 25,5 FE
+         2</div>  
+ 
+ 
+
+
+
+
+     
+
+
+
+   
