@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flächenberechnung durch Integration</title>
+  
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script> 
+ 
+</head>
+<body style="background-color: white;">
+<style>
+  .formel-container {
+    overflow-x: auto;
+    padding: 1rem 0;
+    font-size: 1.2rem; /* Passt die Größe der Formel an */
+  }
+</style>
+
+<div class="formel-container">
+  <math mathsize="1em"><mtext>&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext><mtext>=</mtext><mtext>sin</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#xd7;</mtext><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#x2212;&#x222b;&#x2212;</mtext><msup><mtext>sin</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext><mtext>=</mtext></math><br>
+
+<math mathsize="1em"><mtext>=</mtext><mtext>sin</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#xd7;</mtext><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#x2212;&#x222b;&#x2212;</mtext><mfenced><mrow><mtext>1</mtext><mtext>&#x2212;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced></mrow></mfenced><mtext>dx</mtext><mtext>=</mtext></math><br>
+
+<math mathsize="1em"><mtext>=&#x2212;</mtext><mtext>sin</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#xd7;</mtext><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#x2212;&#x222b;&#x2212;</mtext><mtext>1</mtext><mtext>dx</mtext><mtext>&#xa0;+&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext></math><br>
+
+<math mathsize="1em"><mtext>&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext><mtext>=</mtext><mtext>sin</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#xd7;</mtext><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced><mtext>+</mtext><mtext>x</mtext><mtext>&#xa0;&#x2212;&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext><mtext>&#xa0;|+&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext></math><br>
+
+<math mathsize="1em"><mn>2</mn><mo>&#xd7;</mo><mo>&#x222b;</mo><msup><mi>cos</mi><mn>2</mn></msup><mfenced><mi mathvariant="normal">x</mi></mfenced><mi>dx</mi><mo>=</mo><mi mathvariant="normal">x</mi><mo>+</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xd7;</mo><mi>cos</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xa0;</mo><mo>|</mo><mo>&#xf7;</mo><mn>2</mn></math><br>
+
+<math mathsize="1em"><mo>&#x222b;</mo><msup><mi>sin</mi><mn>2</mn></msup><mfenced><mi mathvariant="normal">x</mi></mfenced><mi>dx</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mi mathvariant="normal">x</mi><mo>+</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xd7;</mo><mi>cos</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></mrow></mfenced></math><br>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mo>&#x222b;</mo><mn>0</mn><mfrac><mi mathvariant="normal">&#x3c0;</mi><mn>2</mn></mfrac></msubsup><msup><mi>cos</mi><mn>2</mn></msup><mfenced><mi mathvariant="normal">x</mi></mfenced><mi>dx</mi><mo>=</mo><msubsup><mfenced open="|" close="|"><mtable><mtr><mtd><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mi mathvariant="normal">x</mi><mo>+</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xd7;</mo><mi>cos</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></mrow></mfenced></mtd></mtr></mtable></mfenced><mn>0</mn><mfrac><mi mathvariant="normal">&#x3c0;</mi><mn>2</mn></mfrac></msubsup><mo>=</mo><mfenced open="|" close="|"><mtable><mtr><mtd><mn>0,785</mn></mtd></mtr></mtable></mfenced></math><br>
+
+<span style="color:red"><b>A = 0,785 = π/4 FE</b></span>
+</div>
