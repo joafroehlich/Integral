@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flächenberechnung durch Integration</title>
+  
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script> 
+ 
+<link rel="stylesheet" href ="style.css"> 
+
+</head>
+<body style="background-color: white;">
+
+    <style> 
+         
+        .Text1 {font-size: 1.5em;font-family: Verdana,Sans-serif; margin:0.5em;}
+        .Text2 { font-size: 1em; font-family: Verdana,Sans-serif;margin-top:1em;margin-left:0.5em;}
+        .Text3 { font-size: 0.6em; font-family: monospace,monospace;margin:0.5em; }
+        
+        body { margin: 0; font-family: Verdana,Sans-serif; font-size: 1.1em; line-height: 1; background: #fff; }  
+       main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1rem; margin: 1.4rem 0 0.3rem; }
+.check input { font-size: 1.05rem; padding: 0.2rem; width: 4rem; }
+.check button { font-size: 1.05rem; padding: 0.2rem 0.6rem; } 
+.br-mobil {
+            display: none;}
+
+.br-desk {
+            display: block;}
+.desktop-break {
+            display: block;
+                 content: "";   
+                 height: 0.8em;  }
+.desktop-plus {
+            display: inline-block;}
+.mobile-break {
+            display: none; }            
+.mobile-plus {
+            display: none;}
+.nur-mobil {
+               display: none;
+               } 
+     .nur-desk {
+      display: block;
+    max-width: 100%;
+       height: auto;          
+            }                   
+
+   @media screen and (max-width: 576px) {
+
+            .br-mobil {
+                display: block;}
+
+            .br-desk {
+                display: none;} 
+
+            .desktop-break {
+                display: none; }    
+                
+            .desktop-plus {
+                display: none; }
+
+            .mobile-break {
+                 display: block;
+                 content: "";   
+                 height: 0.8em;  }                
+                          
+            .mobile-plus {
+                 display: inline-block; }
+                           
+         .nur-desk {
+    display: none;          
+            }            
+
+         .nur-mobil {
+    display: block;          
+            }}               
+
+        input {background-color:yellow; }
+
+        img {
+            
+             display: block;   
+            max-width: 100%;
+               height: auto;
+               
+            }
+       
+        
+        
+    </style>
+
+    <main>
+
+
+<div style ="white-space:pre-wrap;"><h2>Aufgabe 50</h2>
+Berechnen Sie den Flächeninhalt A, der von <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi>cos</mi><mn>2</mn></msup><mfenced><mi mathvariant="normal">x</mi></mfenced></math>, der x-Achse und von x = 0 bis x = π/2 begrenzt wird.      
+
+<img src="Aufgabe50.jpg" >
+
+Nullstellen:
+
+<math mathsize="1em"><msup><mi>cos</mi><mn>2</mn></msup><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>=</mo><mn>0</mn></math>
+
+x = π/2   
+
+f<sub>(-x)</sub> = cos² (-x) = cos² (x)
+
+f<sub>(x)</sub> = f<sub>(-x)</sub> --> f<sub>(x)</sub> ist achsensymmetrisch
+
+Partielle Integration:
+
+<math mathsize="1em"><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext><mo>&#xa0;</mo><mtext>=&#x222b;</mtext><mfenced><mrow><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#xd7;</mtext><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced></mrow></mfenced><mtext>dx</mtext></math>
+
+u = cos x, u' = - sin x
+
+v' = cos x, v = sin x<br class="br-mobil"><br class="br-mobil"><img  src="Aufgabe50a.jpg" class="nur-mobil" >
+
+<div class="nur-desk"><math mathsize="1em"><mtext>&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext><mtext>=</mtext><mtext>sin</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#xd7;</mtext><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#x2212;&#x222b;&#x2212;</mtext><msup><mtext>sin</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext><mtext>=</mtext></math>
+
+<math mathsize="1em"><mtext>=</mtext><mtext>sin</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#xd7;</mtext><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#x2212;&#x222b;&#x2212;</mtext><mfenced><mrow><mtext>1</mtext><mtext>&#x2212;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced></mrow></mfenced><mtext>dx</mtext><mtext>=</mtext></math>
+
+<math mathsize="1em"><mtext>=&#x2212;</mtext><mtext>sin</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#xd7;</mtext><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#x2212;&#x222b;&#x2212;</mtext><mtext>1</mtext><mtext>dx</mtext><mtext>&#xa0;+&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext></math>
+
+<math mathsize="1em"><mtext>&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext><mtext>=</mtext><mtext>sin</mtext><mfenced><mtext>x</mtext></mfenced><mtext>&#xd7;</mtext><mtext>cos</mtext><mfenced><mtext>x</mtext></mfenced><mtext>+</mtext><mtext>x</mtext><mtext>&#xa0;&#x2212;&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext><mtext>&#xa0;|+&#x222b;</mtext><msup><mtext>cos</mtext><mtext>2</mtext></msup><mfenced><mtext>x</mtext></mfenced><mtext>dx</mtext></math>
+
+<math mathsize="1em"><mn>2</mn><mo>&#xd7;</mo><mo>&#x222b;</mo><msup><mi>cos</mi><mn>2</mn></msup><mfenced><mi mathvariant="normal">x</mi></mfenced><mi>dx</mi><mo>=</mo><mi mathvariant="normal">x</mi><mo>+</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xd7;</mo><mi>cos</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xa0;</mo><mo>|</mo><mo>&#xf7;</mo><mn>2</mn></math>
+
+<math mathsize="1em"><mo>&#x222b;</mo><msup><mi>sin</mi><mn>2</mn></msup><mfenced><mi mathvariant="normal">x</mi></mfenced><mi>dx</mi><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mi mathvariant="normal">x</mi><mo>+</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xd7;</mo><mi>cos</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></mrow></mfenced></math>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mo>&#x222b;</mo><mn>0</mn><mfrac><mi mathvariant="normal">&#x3c0;</mi><mn>2</mn></mfrac></msubsup><msup><mi>cos</mi><mn>2</mn></msup><mfenced><mi mathvariant="normal">x</mi></mfenced><mi>dx</mi><mo>=</mo><msubsup><mfenced open="|" close="|"><mtable><mtr><mtd><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mi mathvariant="normal">x</mi><mo>+</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xd7;</mo><mi>cos</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></mrow></mfenced></mtd></mtr></mtable></mfenced><mn>0</mn><mfrac><mi mathvariant="normal">&#x3c0;</mi><mn>2</mn></mfrac></msubsup><mo>=</mo><mfenced open="|" close="|"><mtable><mtr><mtd><mn>0,785</mn></mtd></mtr></mtable></mfenced></math></div>
+
+<span style="color:red"><b>A = 0,785 = π/4 FE</b></span></div>
+
+   
