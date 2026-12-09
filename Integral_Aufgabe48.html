@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flächenberechnung durch Integration</title>
+  
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script> 
+
+<link rel="stylesheet" href ="style.css"> 
+
+</head>
+<body style="background-color: white;">
+
+    <style> 
+         
+        .Text1 {font-size: 1.5em;font-family: Verdana,Sans-serif; margin:0.5em;}
+        .Text2 { font-size: 1em; font-family: Verdana,Sans-serif;margin-top:1em;margin-left:0.5em;}
+        .Text3 { font-size: 0.6em; font-family: monospace,monospace;margin:0.5em; }
+        
+        body { margin: 0; font-family: Verdana,Sans-serif; font-size: 1.05rem; line-height: 1.2; background: #fff; }  
+       main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1rem; margin: 1.4rem 0 0.3rem; }
+.check input { font-size: 1.05rem; padding: 0.2rem; width: 4rem; }
+.check button { font-size: 1.05rem; padding: 0.2rem 0.6rem; } 
+.br-mobil {
+            display: none;}
+.br-desk {
+            display: block;}
+.desktop-break {
+            display: block;
+                 content: "";   
+                 height: 0.8em;  }
+.desktop-plus {
+            display: inline-block;}
+.mobile-break {
+            display: none; }            
+.mobile-plus {
+            display: none;}  
+
+@media screen and (max-width: 576px) {
+
+            .br-mobil {
+                display: block;}
+
+            .br-desk {
+                display: none;} 
+
+            .desktop-break {
+                display: none; }    
+                
+            .desktop-plus {
+                display: none; }
+
+            .mobile-break {
+                 display: block;
+                 content: "";   
+                 height: 0.8em;  }                
+                          
+            .mobile-plus {
+                 display: inline-block; }
+                           
+                }
+
+        input {background-color:yellow; }
+
+        img {
+               max-width: 100%;
+               height: auto;
+               display: block;
+            }    
+        
+    </style>
+
+    <main>
+
+
+<h2>Aufgabe 48</h2>
+<div style ="white-space:pre-wrap;">Berechnen Sie den Flächeninhalt A, der von <math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mn>1</mn><mo>+</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></math>, der x-Achse und von x = -π bis x = π begrenzt wird.         
+
+<img src="Aufgabe48.jpg" >
+
+Nullstellen:
+
+1 + sin (x) = 0 |-1
+
+sin (x) = -1
+
+<math mathsize="1em"><msub><mi mathvariant="normal">x</mi><mn>1</mn></msub><mo>=</mo><mfrac><mi mathvariant="normal">&#x3c0;</mi><mn>2</mn></mfrac></math> Berührpunkt, weil sin (x) um 1 nach oben verschoben ist
+
+<math mathsize="1em"><msub><mi mathvariant="normal">x</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><mn>3</mn><mi mathvariant="normal">&#x3c0;</mi></mrow><mn>2</mn></mfrac></math> Berührpunkt, weil sin (x) um 1 nach oben verschoben ist
+
+Der Flächeninhalt von -π bis -π/2 ist gleich groß wie der von π bis 3π/2
+
+--> Integration von -π/2 bis 3π/2
+
+<math mathsize="1em"><mtext>A</mtext><mo>&#xa0;</mo><mtext>=</mtext><mo>&#xa0;</mo><msubsup><mo>&#x222b;</mo><mrow><mo>&#x2212;</mo><mfrac><mi mathvariant="normal">&#x3c0;</mi><mn>2</mn></mfrac></mrow><mfrac><mrow><mn>3</mn><mi mathvariant="normal">&#x3c0;</mi></mrow><mn>2</mn></mfrac></msubsup><mfenced><mrow><mn>1</mn><mo>+</mo><mi>sin</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></mrow></mfenced><mtext>dx</mtext><mo>&#xa0;</mo></math>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mfenced open="|" close="|"><mrow><mi mathvariant="normal">x</mi><mo>&#x2212;</mo><mi>cos</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></mrow></mfenced><mrow><mo>&#x2212;</mo><mfrac><mi mathvariant="normal">&#x3c0;</mi><mn>2</mn></mfrac></mrow><mfrac><mrow><mn>3</mn><mi mathvariant="normal">&#x3c0;</mi></mrow><mn>2</mn></mfrac></msubsup><mo>=</mo><mfenced open="|" close="|"><mtable><mtr><mtd><mn>4</mn><mo>,</mo><mn>71</mn><mo>-</mo><mfenced><mrow><mo>&#x2212;</mo><mn>1</mn><mo>,</mo><mn>57</mn></mrow></mfenced></mtd></mtr></mtable></mfenced></math>
+
+<span style="color:red"><b>A = 6,28 = 2π FE</b></span></div>
+
+   
