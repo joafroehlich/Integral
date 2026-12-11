@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de">
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flächenberechnung durch Integration</title>
+  
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script> 
+ 
+</head>
+<body style="background-color: white;">
+
+    <style> 
+         
+        .Text1 {font-size: 1.5em;font-family: Verdana,Sans-serif; margin:0.5em;}
+        .Text2 { font-size: 1em; font-family: Verdana,Sans-serif;margin-top:1em;margin-left:0.5em;}
+        .Text3 { font-size: 0.6em; font-family: monospace,monospace;margin:0.5em; }
+        
+        body { margin: 0; font-family: Verdana,Sans-serif; font-size: 1.1em; line-height: 1.2; background: #fff; }  
+       main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1rem; margin: 1.4rem 0 0.3rem; }
+.check input { font-size: 1.05rem; padding: 0.2rem; width: 4rem; }
+.check button { font-size: 1.05rem; padding: 0.2rem 0.6rem; } 
+.br-mobil {
+            display: none;}
+.br-desk {
+            display: block;}
+.desktop-break {
+            display: block;
+                 content: "";   
+                 height: 0.8em;  }
+.desktop-plus {
+            display: inline-block;}
+.mobile-break {
+            display: none; }            
+.mobile-plus {
+            display: none;}  
+
+@media screen and (max-width: 576px) {
+
+            .br-mobil {
+                display: block;}
+
+            .br-desk {
+                display: none;} 
+
+            .desktop-break {
+                display: none; }    
+                
+            .desktop-plus {
+                display: none; }
+
+            .mobile-break {
+                 display: block;
+                 content: "";   
+                 height: 0.8em;  }                
+                          
+            .mobile-plus {
+                 display: inline-block; }
+                           
+                }
+
+        input {background-color:yellow; }
+
+        img {
+               max-width: 100%;
+               height: auto;
+               display: block;
+            }    
+        
+    </style>
+
+    <main>
+
+
+<h2>Aufgabe 63</h2>
+
+<div style ="white-space:pre-wrap;">
+Berechnen Sie den Flächeninhalt A zwischen dem Graphen von f<sub>(x)</sub> und der x-Achse.
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></msup><mo>+</mo><mfrac><mn>3</mn><mrow><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></msup></mrow></mfrac><mo>&#x2212;</mo><mn>4</mn></math>
+
+<img src="Aufgabe63.jpg" >
+
+Nullstellen:
+
+e<sup>x</sup> + 3 * e<sup>-x</sup> - 4 = 0 | *e<sup>x</sup>
+
+e<sup>2x</sup> + 3 - 4e<sup>x</sup> = 0
+
+p, q - Formel:
+
+p = -4, q = 3
+
+<math mathsize="1em"><msub><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></msup><mrow><mn>1</mn><mo>,</mo><mn>2</mn></mrow></msub><mo>=</mo><mo>&#x2212;</mo><mfrac><mrow><mo>&#x2212;</mo><mn>4</mn></mrow><mn>2</mn></mfrac><mo>&#xb1;</mo><msqrt><mrow><msup><mfenced><mfrac><mrow><mo>&#x2212;</mo><mn>4</mn></mrow><mn>2</mn></mfrac></mfenced><mn>2</mn></msup><mo>&#x2212;</mo><mn>3</mn></mrow></msqrt></math>
+
+e<sup>x</sup><sub>1,2</sub> = 2 ± 1
+
+e<sup>x</sup><sub>1</sub> = 3 --> x = ln(3) = 1,1 
+
+e<sup>x</sup><sub>2</sub> = 1 --> x = ln(1) = 0
+
+Integration durch Substitution:
+
+<math mathsize="1em"><mo>&#x222b;</mo><msup><mi mathvariant="normal">e</mi><mrow><mo>&#x2212;</mo><mi mathvariant="normal">x</mi></mrow></msup><mi mathvariant="normal">dx</mi></math>
+
+z = -x
+
+ dz
+---- = - 1 | *dx
+ dx
+
+dz = -dx |*(-1)
+
+dx = -dz
+
+<math mathsize="1em"><mo>&#x222b;</mo><msup><mi mathvariant="normal">e</mi><mrow><mo>&#x2212;</mo><mi mathvariant="normal">x</mi></mrow></msup><mi mathvariant="normal">dx</mi><mo>=</mo><mo>&#x222b;</mo><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">z</mi></msup><mfenced><mrow><mo>&#x2212;</mo><mi mathvariant="normal">dz</mi></mrow></mfenced><mo>=</mo><mo>&#x2212;</mo><mo>&#x222b;</mo><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">z</mi></msup><mi mathvariant="normal">dz</mi><mo>=</mo><mo>&#x2212;</mo><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">z</mi></msup><mo>=</mo><mo>&#x2212;</mo><msup><mi mathvariant="normal">e</mi><mrow><mo>&#x2212;</mo><mi mathvariant="normal">x</mi></mrow></msup></math>
+
+<math mathsize="1em"><mo>&#x222b;</mo><mfenced><mrow><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></msup><mo>+</mo><mn>3</mn><msup><mi mathvariant="normal">e</mi><mrow><mo>&#x2212;</mo><mi mathvariant="normal">x</mi></mrow></msup><mo>&#x2212;</mo><mn>4</mn></mrow></mfenced><mi mathvariant="normal">dx</mi><mo>=</mo><mfenced open="|" close="|"><mrow><mtable><mtr><mtd><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></msup><mo>&#x2212;</mo><mn>3</mn><msup><mi mathvariant="normal">e</mi><mrow><mo>&#x2212;</mo><mi mathvariant="normal">x</mi></mrow></msup></mtd></mtr></mtable><mo>&#x2212;</mo><mn>4</mn><mi mathvariant="normal">x</mi></mrow></mfenced></math>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mfenced open="|" close="|"><mrow><mtable><mtr><mtd><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></msup><mo>&#x2212;</mo><mn>3</mn><msup><mi mathvariant="normal">e</mi><mrow><mo>&#x2212;</mo><mi mathvariant="normal">x</mi></mrow></msup></mtd></mtr></mtable><mo>&#x2212;</mo><mn>4</mn><mi mathvariant="normal">x</mi></mrow></mfenced><mn>0</mn><mrow><mn>1</mn><mo>,</mo><mn>1</mn></mrow></msubsup><mo>=</mo><mfenced open="|" close="|"><mtable><mtr><mtd><mn>3</mn><mo>&#x2212;</mo><mn>1</mn><mo>&#x2212;</mo><mn>4</mn><mo>,</mo><mn>4</mn><mo>&#x2212;</mo><mfenced><mrow><mn>1</mn><mo>&#x2212;</mo><mn>3</mn></mrow></mfenced></mtd></mtr></mtable></mfenced></math>
+
+<span style="color:red"><b>A = 0,4 FE</b></span></div>
+
+   
