@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="de">
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flächenberechnung durch Integration</title>
+  
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script> 
+ 
+</head>
+<body style="background-color: white;">
+
+    <style> 
+         
+        .Text1 {font-size: 1.5em;font-family: Verdana,Sans-serif; margin:0.5em;}
+        .Text2 { font-size: 1em; font-family: Verdana,Sans-serif;margin-top:1em;margin-left:0.5em;}
+        .Text3 { font-size: 0.6em; font-family: monospace,monospace;margin:0.5em; }
+        
+        body { margin: 0; font-family: Verdana,Sans-serif; font-size: 1.1em; line-height: 1.2; background: #fff; }  
+       main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1rem; margin: 1.4rem 0 0.3rem; }
+.check input { font-size: 1.05rem; padding: 0.2rem; width: 4rem; }
+.check button { font-size: 1.05rem; padding: 0.2rem 0.6rem; } 
+.br-mobil {
+            display: none;}
+.br-desk {
+            display: block;}
+.desktop-break {
+            display: block;
+                 content: "";   
+                 height: 0.8em;  }
+.desktop-plus {
+            display: inline-block;}
+.mobile-break {
+            display: none; }            
+.mobile-plus {
+            display: none;}  
+
+@media screen and (max-width: 576px) {
+
+            .br-mobil {
+                display: block;}
+
+            .br-desk {
+                display: none;} 
+
+            .desktop-break {
+                display: none; }    
+                
+            .desktop-plus {
+                display: none; }
+
+            .mobile-break {
+                 display: block;
+                 content: "";   
+                 height: 0.8em;  }                
+                          
+            .mobile-plus {
+                 display: inline-block; }
+                           
+                }
+
+        input {background-color:yellow; }
+
+        img {
+               max-width: 100%;
+               height: auto;
+               display: block;
+            }    
+        
+    </style>
+
+    <main>
+
+
+<h2>Aufgabe 75</h2>
+
+<div style ="white-space:pre-wrap;">
+Berechnen Sie den Flächeninhalt A zwischen dem Graphen von f<sub>(x)</sub> und der x-Achse.
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mn>0</mn><mo>,</mo><mn>2</mn><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>+</mo><mi mathvariant="normal">x</mi><mo>+</mo><mn>1</mn><mo>,</mo><mn>2</mn></math>
+
+<img src="Aufgabe75.jpg" >
+
+Nullstellen:
+
+0,2x<sup>2</sup> + x + 1,2 = 0 | :0,2
+
+x<sup>2</sup> + 5x + 6 = 0
+
+Linearfaktoren:
+
+x<sup>2</sup> + 5x + 6 = (x + 2)(x + 3) = 0
+
+x<sub>1</sub> = -2
+
+x<sub>2</sub> = -3
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mo>&#x222b;</mo><mrow><mo>&#x2212;</mo><mn>3</mn></mrow><mrow><mo>&#x2212;</mo><mn>2</mn></mrow></msubsup><mfenced><mrow><mn>0</mn><mo>,</mo><mn>2</mn><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>+</mo><mi mathvariant="normal">x</mi><mo>+</mo><mn>1</mn><mo>,</mo><mn>2</mn></mrow></mfenced><mi>dx</mi></math>
+  
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mfenced open="|" close="|"><mrow><mtable><mtr><mtd><mfrac><mrow><mn>0</mn><mo>,</mo><mn>2</mn><msup><mi mathvariant="normal">x</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac><mo>&#x2212;</mo><mo>&#xa0;</mo></mtd></mtr></mtable><mfrac><mrow><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac><mo>+</mo><mn>1</mn><mo>,</mo><mn>2</mn><mi mathvariant="normal">x</mi></mrow></mfenced><mrow><mo>&#x2212;</mo><mn>3</mn></mrow><mrow><mo>&#x2212;</mo><mn>2</mn></mrow></msubsup></math>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><mfenced open="|" close="|"><mrow><mo>&#x2212;</mo><mfrac><mrow><mn>1</mn><mo>,</mo><mn>6</mn></mrow><mn>3</mn></mfrac><mo>+</mo><mn>2</mn><mo>&#x2212;</mo><mn>2</mn><mo>,</mo><mn>4</mn><mo>&#x2212;</mo><mfenced><mrow><mo>&#x2212;</mo><mo>&#xa0;</mo><mfrac><mrow><mn>5</mn><mo>,</mo><mn>4</mn></mrow><mn>3</mn></mfrac><mo>+</mo><mn>4</mn><mo>,</mo><mn>5</mn><mo>&#x2212;</mo><mn>3</mn><mo>,</mo><mn>6</mn></mrow></mfenced></mrow></mfenced></math>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><mfenced open="|" close="|"><mrow><mo>&#x2212;</mo><mn>0,933</mn><mo>-</mo><mfenced><mrow><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>9</mn></mrow></mfenced></mrow></mfenced></math>
+
+<span style="color:red"><b>A = 0,033 FE</b></span></div>
+
+   
