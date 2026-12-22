@@ -21,7 +21,7 @@
         .Text3 { font-size: 0.6em; font-family: monospace,monospace;margin:0.5em; }
         
         body { margin: 0; font-family: Verdana,Sans-serif; font-size: 1.1em; line-height: 1.2; background: #fff; }  
-       main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+       main { max-width: 40rem; margin: 0 auto; padding: 1rem;overflow-x:auto; }
 h1 { font-size: 1.5rem; }
 h2 { font-size: 1rem; margin: 1.4rem 0 0.3rem; }
 .check input { font-size: 1.05rem; padding: 0.2rem; width: 4rem; }
@@ -93,18 +93,18 @@ Nullstellen:
 
 Durch Probieren ermittelt x<sub>1</sub> = -1
 
-<pre>Polynomdivision:
+Polynomdivision:
 
   -0,2x<sup>3</sup> + 0,6x<sup>2</sup> + 1,8x + 1 : (x + 1) = -0,2x<sup>2</sup> + 0,8x + 1
 -(-0,2x<sup>3</sup> - 0,2x<sup>2</sup>)
 ------------------
               0,8x<sup>2</sup> + 1,8x
             -(0,8x<sup>2</sup> + 0,8x)
-            --- ---------------
-                           x + 1    
-                         -(x + 1)  
-                          ---------
-                                  0 </pre> 
+            ------------------
+                         x + 1    
+                       -(x + 1)  
+                       ---------
+                             0  
 
 -0,2x<sup>3</sup> + 0,8x + 1 = 0 | :(-0,2)
 
