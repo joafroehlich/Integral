@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flächenberechnung durch Integration</title>
+  
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script> 
+ 
+</head>
+<body style="background-color: white;">
+
+    <style> 
+         
+        .Text1 {font-size: 1.5em;font-family: Verdana,Sans-serif; margin:0.5em;}
+        .Text2 { font-size: 1em; font-family: Verdana,Sans-serif;margin-top:1em;margin-left:0.5em;}
+        .Text3 { font-size: 0.6em; font-family: monospace,monospace;margin:0.5em; }
+        
+        body { margin: 0; font-family: Verdana,Sans-serif; font-size: 1.1em; line-height: 1.2; background: #fff; }  
+       main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1rem; margin: 1.4rem 0 0.3rem; }
+.check input { font-size: 1.05rem; padding: 0.2rem; width: 4rem; }
+.check button { font-size: 1.05rem; padding: 0.2rem 0.6rem; } 
+.br-mobil {
+            display: none;}
+.br-desk {
+            display: block;}
+.desktop-break {
+            display: block;
+                 content: "";   
+                 height: 0.8em;  }
+.desktop-plus {
+            display: inline-block;}
+.mobile-break {
+            display: none; }            
+.mobile-plus {
+            display: none;}  
+
+@media screen and (max-width: 576px) {
+
+            .br-mobil {
+                display: block;}
+
+            .br-desk {
+                display: none;} 
+
+            .desktop-break {
+                display: none; }    
+                
+            .desktop-plus {
+                display: none; }
+
+            .mobile-break {
+                 display: block;
+                 content: "";   
+                 height: 0.8em;  }                
+                          
+            .mobile-plus {
+                 display: inline-block; }
+                           
+                }
+
+        input {background-color:yellow; }
+
+        img {
+               max-width: 100%;
+               height: auto;
+               display: block;
+            }    
+        
+    </style>
+
+    <main>
+
+
+<h2>Aufgabe 123</h2>
+
+<div style ="white-space:pre-wrap;">
+Berechnen Sie den Flächeninhalt A zwischen 
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mn>2</mn><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></math> und <math mathsize="1em"><msub><mi mathvariant="normal">g</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mi mathvariant="normal">x</mi><mo>+</mo><mn>1</mn></math>
+
+<img src="Aufgabe123.jpg" >
+
+Schnittpunkte:
+
+f<sub>(x)</sub> = g<sub>(x)</sub>
+
+2x<sup>2</sup> = x + 1 | -x - 1
+
+2x<sup>2</sup> - x - 1 = 0
+
+A, B, C-Formel:
+
+A = 2, B = -1, C = -1
+
+<math mathsize="1em"><msub><mi mathvariant="normal">x</mi><mrow><mn>1</mn><mo>,</mo><mn>2</mn></mrow></msub><mo>=</mo><mfrac><mrow><mo>&#x2212;</mo><mfenced><mrow><mo>&#x2212;</mo><mn>1</mn></mrow></mfenced><mo>&#xb1;</mo><msqrt><mrow><msup><mfenced><mrow><mo>&#x2212;</mo><mn>1</mn></mrow></mfenced><mn>2</mn></msup><mo>&#x2212;</mo><mn>4</mn><mo>&#xd7;</mo><mn>2</mn><mo>&#xd7;</mo><mfenced><mrow><mo>&#x2212;</mo><mn>1</mn></mrow></mfenced></mrow></msqrt></mrow><mrow><mn>2</mn><mo>&#xd7;</mo><mn>2</mn></mrow></mfrac></math>
+
+<math mathsize="1em"><msub><mi mathvariant="normal">x</mi><mrow><mn>1</mn><mo>,</mo><mn>2</mn></mrow></msub><mo>=</mo><mfrac><mrow><mn>1</mn><mo>&#xb1;</mo><mn>3</mn></mrow><mrow><mo>&#xA0;</mo><mn>4</mn></mrow></mfrac></math>
+
+x<sub>1</sub> = 1
+
+x<sub>2</sub> = -0,5 
+ 
+f<sub>(x)</sub> - g<sub>(x)</sub> = 2x<sup>2</sup> - (x + 1) = 2x<sup>2</sup> - x - 1
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mo>&#x222b;</mo><mrow><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><mn>1</mn></msubsup><mfenced><mrow><mn>2</mn><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>&#x2212;</mo><mi mathvariant="normal">x</mi><mo>&#x2212;</mo><mn>1</mn></mrow></mfenced><mi>dx</mi></math>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mfenced open="|" close="|"><mrow><mfrac><mrow><mn>2</mn><msup><mi mathvariant="normal">x</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac><mo>&#x2212;</mo><mfrac><mrow><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup></mrow><mn>2</mn></mfrac><mo>&#x2212;</mo><mi mathvariant="normal">x</mi></mrow></mfenced><mrow><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow><mn>1</mn></msubsup><mo class="mobile-break" ></mo><mo class="mobile-plus" ><mi mathvariant="normal">A</mi></mo><mo>=</mo><mfenced open="|" close="|"><mtable><mtr><mtd><mn>0</mn><mo>,</mo><mn>67</mn><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>5</mn><mo>&#x2212;</mo><mn>1</mn><mo>&#x2212;</mo><mfenced><mrow><mo>&#x2212;</mo><mn>0,083</mn><mo>&#x2212;</mo><mn>0,125</mn><mo>+</mo><mn>0</mn><mo>,</mo><mn>5</mn></mrow></mfenced></mtd></mtr></mtable></mfenced></math>
+
+<span style="color:red"><b>A = 1,12 FE</b></span></div>
+
+   
