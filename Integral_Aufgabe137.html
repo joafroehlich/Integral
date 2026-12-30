@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="de">
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flächenberechnung durch Integration</title>
+  
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script> 
+ 
+</head>
+<body style="background-color: white;">
+
+    <style> 
+         
+        .Text1 {font-size: 1.5em;font-family: Verdana,Sans-serif; margin:0.5em;}
+        .Text2 { font-size: 1em; font-family: Verdana,Sans-serif;margin-top:1em;margin-left:0.5em;}
+        .Text3 { font-size: 0.6em; font-family: monospace,monospace;margin:0.5em; }
+        
+        body { margin: 0; font-family: Verdana,Sans-serif; font-size: 1.1em; line-height: 1.2; background: #fff; }  
+       main { max-width: 40rem; margin: 0 auto; padding: 1rem; }
+h1 { font-size: 1.5rem; }
+h2 { font-size: 1rem; margin: 1.4rem 0 0.3rem; }
+.check input { font-size: 1.05rem; padding: 0.2rem; width: 4rem; }
+.check button { font-size: 1.05rem; padding: 0.2rem 0.6rem; } 
+.br-mobil {
+            display: none;}
+.br-desk {
+            display: block;}
+.desktop-break {
+            display: block;
+                 content: "";   
+                 height: 0.8em;  }
+.desktop-plus {
+            display: inline-block;}
+.mobile-break {
+            display: none; }            
+.mobile-plus {
+            display: none;}  
+
+@media screen and (max-width: 576px) {
+
+            .br-mobil {
+                display: block;}
+
+            .br-desk {
+                display: none;} 
+
+            .desktop-break {
+                display: none; }    
+                
+            .desktop-plus {
+                display: none; }
+
+            .mobile-break {
+                 display: block;
+                 content: "";   
+                 height: 0.8em;  }                
+                          
+            .mobile-plus {
+                 display: inline-block; }
+                           
+                }
+
+        input {background-color:yellow; }
+
+        img {
+               max-width: 100%;
+               height: auto;
+               display: block;
+            }    
+        
+    </style>
+
+    <main>
+
+
+<h2>Aufgabe 1367</h2>
+
+<div style ="white-space:pre-wrap;">
+Berechnen Sie den Flächeninhalt A zwischen
+
+<math mathsize="1em"><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mi>ln</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></math> und <math mathsize="1em"><msub><mi mathvariant="normal">g</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>&#x2212;</mo><msup><mi mathvariant="normal">e</mi><mn>2</mn></msup></math>
+
+im Bereich zwischen x = 1 und x = e.         
+
+<img src="Aufgabe137.jpg" >
+
+Schnittpunkte:
+
+f<sub>(x)</sub> = g<sub>(x)</sub>
+
+ln(x) = x<sup>2</sup> - e<sup>2</sup> |-x<sup>2</sup> + e<sup>2</sup>
+
+ln(x) - x<sup>2</sup> + e<sup>2</sup> = 0
+ 
+Newton-Verfahren: Abgelesen x<sub>0</sub> = 2,9
+
+<math mathsize="1em"><msub><mi mathvariant="normal">x</mi><mn>1</mn></msub><mo>&#x2212;</mo><msub><mi mathvariant="normal">x</mi><mn>0</mn></msub><mo>=</mo><mfrac><mrow><msub><mi mathvariant="normal">f</mi><mfenced><mi mathvariant="normal">x</mi></mfenced></msub></mrow><mrow><mi mathvariant="normal">f</mi><msub><mtext>'</mtext><mfenced><mi mathvariant="normal">x</mi></mfenced></msub></mrow></mfrac></math>
+
+<math mathsize="1em"><mi mathvariant="normal">f</mi><msub><mtext>'</mtext><mfenced><mi mathvariant="normal">x</mi></mfenced></msub><mo>=</mo><mfrac><mn>1</mn><mi mathvariant="normal">x</mi></mfrac><mo>&#x2212;</mo><mn>2</mn></math>
+
+<math mathsize="1em"><msub><mi mathvariant="normal">x</mi><mn>1</mn></msub><mo>=</mo><mn>2</mn><mo>,</mo><mn>9</mn><mo>&#x2212;</mo><mfrac><mrow><mi>ln</mi><mfenced><mrow><mn>2</mn><mo>,</mo><mn>9</mn></mrow></mfenced><mo>&#x2212;</mo><mn>2</mn><mo>,</mo><msup><mn>9</mn><mn>2</mn></msup><mo>+</mo><msup><mi mathvariant="normal">e</mi><mn>2</mn></msup></mrow><mrow><mfrac><mn>1</mn><mrow><mn>2</mn><mo>,</mo><mn>9</mn></mrow></mfrac><mo>&#x2212;</mo><mn>2</mn><mo>&#xd7;</mo><mn>2</mn><mo>,</mo><mn>9</mn></mrow></mfrac></math>
+
+x<sub>1</sub> = 2,9 - (-0,008) = 2,91 außerhalb des Intervalls
+
+f<sub>(x)</sub> = g<sub>(x)</sub> = ln(x) - (x<sup>2</sup> - e<sup>2</sup>) = ln x - x<sup>2</sup> + e<sup>2</sup>
+ 
+<math mathsize="1em"><mo>&#x222b;</mo><mi>ln</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mi mathvariant="normal">dx</mi></math>
+
+Partielle Integration:
+ 
+ln(x) = u
+
+u' = <math mathsize="1em"><mfrac><mn>1</mn><mi mathvariant="normal">x</mi></mfrac></math> --> v' = 1 --> v = x
+
+<math mathsize="1em"><mo>&#x222b;</mo><mi>ln</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mi>dx</mi><mo>=</mo><mi>ln</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xd7;</mo><mi mathvariant="normal">x</mi><mo>&#x2212;</mo><mo>&#x222b;</mo><mfenced><mrow><mfrac><mn>1</mn><mi mathvariant="normal">x</mi></mfrac><mo>&#xd7;</mo><mi mathvariant="normal">x</mi></mrow></mfenced><mi mathvariant="normal">dx</mi></math>
+
+<math mathsize="1em"><mo>&#x222b;</mo><mi>ln</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mi>dx</mi><mo>=</mo><mi>ln</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#xd7;</mo><mi mathvariant="normal">x</mi><mo>&#x2212;</mo><mi mathvariant="normal">x</mi><mo>=</mo><mi mathvariant="normal">x</mi><mo>&#xd7;</mo><mfenced><mrow><mi>ln</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#x2212;</mo><mn>1</mn></mrow></mfenced></math>
+
+f<sub>(x)</sub> = g<sub>(x)</sub> = e<sup>x</sup> - (x + 2) = e<sup>x</sup> - x - 2
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mo>&#x222b;</mo><mn>1</mn><mi mathvariant="normal">e</mi></msubsup><mfenced><mrow><mi>ln</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#x2212;</mo><msup><mi mathvariant="normal">x</mi><mn>2</mn></msup><mo>+</mo><msup><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi></msup></mrow></mfenced><mi>dx</mi></math>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><msubsup><mfenced open="|" close="|"><mrow><mi mathvariant="normal">x</mi><mo>&#xd7;</mo><mfenced><mrow><mi>ln</mi><mfenced><mi mathvariant="normal">x</mi></mfenced><mo>&#x2212;</mo><mn>1</mn></mrow></mfenced><mo>&#x2212;</mo><mfrac><mrow><msup><mi mathvariant="normal">x</mi><mn>3</mn></msup></mrow><mn>3</mn></mfrac><mo>+</mo><msup><mi mathvariant="normal">e</mi><mn>2</mn></msup><mo>&#xd7;</mo><mi mathvariant="normal">x</mi></mrow></mfenced><mn>1</mn><mi mathvariant="normal">e</mi></msubsup></math>
+
+<math mathsize="1em"><mi mathvariant="normal">A</mi><mo>=</mo><mfenced open="|" close="|"><mrow><mn>0</mn><mo>&#x2212;</mo><mn>6,695</mn><mo>+</mo><mn>20,085</mn><mo>&#x2212;</mo><mfenced><mrow><mo>&#x2212;</mo><mn>1</mn><mo>&#x2212;</mo><mn>0</mn><mo>,</mo><mn>33</mn><mo>+</mo><mn>7,389</mn></mrow></mfenced></mrow></mfenced></math>
+
+<span style="color:red"><b>A = 7,33 FE</b></span></div>
+
+   
